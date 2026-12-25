@@ -104,7 +104,6 @@ resulting configs and their names.
 | [`eslint-plugin-lit`](https://github.com/43081j/eslint-plugin-lit) | `recommended` |
 | [`eslint-plugin-sonarjs`](https://github.com/SonarSource/SonarJS) | `recommended` |
 | [`eslint-plugin-vue-scoped-css`](https://github.com/future-architect/eslint-plugin-vue-scoped-css) | `recommended` |
-| [`globals`](https://github.com/sindresorhus/globals) | browser globals |
 
 On top of these: semicolons, no trailing commas, no spaces inside braces, always parenthesized arrow
 parameters and 1TBS braces. See [`index.ts`](index.ts) for every override.

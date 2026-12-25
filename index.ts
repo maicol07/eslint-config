@@ -3,7 +3,6 @@ import {configs as litConfigs} from 'eslint-plugin-lit';
 import sonarJs from 'eslint-plugin-sonarjs';
 import eslintPluginVueScopedCSS from 'eslint-plugin-vue-scoped-css';
 import {configs as wcConfigs} from 'eslint-plugin-wc';
-import globals from 'globals';
 
 export default antfu({
   vue: {
@@ -26,11 +25,6 @@ export default antfu({
     'no-plusplus': 'off',
     'no-return-assign': 'error',
     'no-void': ['error', {allowAsStatement: true}]
-  },
-  languageOptions: {
-    globals: {
-      ...globals.browser
-    }
   }
 }, wcConfigs['flat/best-practice'], litConfigs['flat/recommended'], sonarJs.configs.recommended, ...eslintPluginVueScopedCSS.configs['flat/recommended'])
   .override('antfu/stylistic/rules', {
