@@ -126,7 +126,7 @@ npm version <patch|minor|major>
 npm publish
 ```
 
-`prepublishOnly` lints `index.ts` with no warnings allowed and rebuilds before publishing.
+`prepublishOnly` rebuilds and then lints `index.ts` with no warnings allowed before publishing.
 
 ---
 
