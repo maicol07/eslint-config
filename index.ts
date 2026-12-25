@@ -32,7 +32,7 @@ export default antfu({
       ...globals.browser
     }
   }
-}, wcConfigs['flat/recommended'], wcConfigs['flat/best-practice'], litConfigs['flat/recommended'], sonarJs.configs.recommended, ...eslintPluginVueScopedCSS.configs['flat/recommended'])
+}, wcConfigs['flat/best-practice'], litConfigs['flat/recommended'], sonarJs.configs.recommended, ...eslintPluginVueScopedCSS.configs['flat/recommended'])
   .override('antfu/stylistic/rules', {
     rules: {
       'style/arrow-parens': ['error', 'always'],

@@ -100,7 +100,7 @@ resulting configs and their names.
 | Source | |
 |---|---|
 | [`@antfu/eslint-config`](https://github.com/antfu/eslint-config) | base config, with Vue (+ [a11y](https://github.com/vue-a11y/eslint-plugin-vuejs-accessibility)), type-aware TypeScript and antislop enabled |
-| [`eslint-plugin-wc`](https://github.com/43081j/eslint-plugin-wc) | `recommended` + `best-practice` |
+| [`eslint-plugin-wc`](https://github.com/43081j/eslint-plugin-wc) | `best-practice` (includes `recommended`) |
 | [`eslint-plugin-lit`](https://github.com/43081j/eslint-plugin-lit) | `recommended` |
 | [`eslint-plugin-sonarjs`](https://github.com/SonarSource/SonarJS) | `recommended` |
 | [`eslint-plugin-vue-scoped-css`](https://github.com/future-architect/eslint-plugin-vue-scoped-css) | `recommended` |
