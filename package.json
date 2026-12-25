@@ -17,8 +17,7 @@
   "files": [
     "README.md",
     "index.d.ts",
-    "index.js",
-    "types/*.d.ts"
+    "index.js"
   ],
   "scripts": {
     "build": "tsc",
